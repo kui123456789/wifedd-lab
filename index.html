@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12354a">
+  <meta name="description" content="WIFEDD 开发实验室：在浏览器中体验原创游戏，探索公开的开发工具和算法实验。">
+  <link rel="canonical" href="https://wifedd.hidns.cc/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <title>WIFEDD · 开发实验室</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转至内容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="WIFEDD 开发实验室首页">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12"/><path d="M10 17l7 16 7-12 7 12 7-16M15 10h18"/></svg>
+        <span><b>WIFEDD</b><small>开发实验室</small></span>
+      </a>
+      <nav aria-label="主导航"><a href="#featured">在线体验</a><a href="#projects">公开项目</a><a class="nav-github" href="https://github.com/kui123456789" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="site-label"><span class="signal" aria-hidden="true"></span> 项目索引 / 开放浏览</p>
+        <h1 id="intro-title">让代码抵达<br>浏览器。</h1>
+        <p class="lede">一处记录开发实验与可运行项目的小站。从原创游戏到命令行工具，在这里体验成果、找到源码，继续探索它们背后的实现。</p>
+        <div class="intro-actions"><a class="button primary" href="#featured">开始体验 <span aria-hidden="true">↓</span></a><a class="text-link" href="#projects">浏览项目库 <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="intro-board" aria-label="本期实验：Skyline Courier">
+        <div class="board-top"><span>本期实验</span><span class="live-label"><span aria-hidden="true"></span> 浏览器游戏</span></div>
+        <a class="board-image" href="./play/skyline/" aria-label="打开 Skyline Courier 在线游戏"><img src="./assets/skyline-route.jpg" width="1280" height="720" alt="Skyline Courier 游戏画面：一架红色小飞机飞越山谷，前方是金色目标圆环。"><span class="play-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> 在线试玩</span></a>
+        <div class="board-bottom"><strong>Skyline Courier</strong><span>山谷航线 / 01</span></div>
+      </div>
+    </section>
+
+    <section id="featured" class="feature" aria-labelledby="feature-title">
+      <div class="section-heading"><div><p class="section-kicker">在线体验</p><h2 id="feature-title">穿过山谷，安全降落</h2></div><a class="source-link" href="https://github.com/kui123456789/makefun-flight-game-26" target="_blank" rel="noopener noreferrer">查看源码 <span aria-hidden="true">↗</span></a></div>
+      <div class="feature-content">
+        <div>
+          <p class="project-name">Skyline Courier <span>原创 2D 飞行游戏</span></p>
+          <p>驾驶一架小型螺旋桨飞机穿越程序生成的山谷，依次通过目标圆环，控制油门与高度，最终在跑道上平稳着陆。游戏提供三条挑战路线、实时仪表和合成音效。</p>
+          <p class="desktop-note">推荐使用电脑浏览器和键盘。游戏直接在本站运行，无需下载、登录或安装。</p>
+          <a class="button primary" href="./play/skyline/">进入游戏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="flight-card" aria-label="操作说明">
+          <h3>快速操作手册</h3>
+          <dl><div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>选择任务</dd></div><div><dt><kbd>Enter</kbd></dt><dd>开始飞行</dd></div><div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>俯仰</dd></div><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>转向</dd></div><div><dt><kbd>W</kbd> <kbd>S</kbd></dt><dd>调节油门</dd></div><div><dt><kbd>R</kbd> <kbd>P</kbd></dt><dd>重来 / 暂停</dd></div></dl>
+          <p>源项目以 <a href="./play/skyline/LICENSE.txt">MIT 许可证</a>发布，本页保留了原版游戏和许可证。</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="section-kicker">项目库</p><h2 id="projects-title">找到一个值得研究的项目</h2></div><a class="source-link" href="https://github.com/kui123456789?tab=repositories" target="_blank" rel="noopener noreferrer">更多公开仓库 <span aria-hidden="true">↗</span></a></div>
+      <p class="section-copy">这里收录了一组已公开的代码实验。每个条目都可以访问原始仓库，阅读实现和使用说明。</p>
+      <div class="filters" aria-label="筛选项目">
+        <div class="filter-tabs" role="group" aria-label="项目分类"><button type="button" class="filter selected" data-filter="all" aria-pressed="true">全部</button><button type="button" class="filter" data-filter="web" aria-pressed="false">浏览器</button><button type="button" class="filter" data-filter="tools" aria-pressed="false">开发工具</button><button type="button" class="filter" data-filter="algorithms" aria-pressed="false">算法</button></div>
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">搜索项目</span><input type="search" id="project-search" placeholder="搜索项目" autocomplete="off"></label>
+      </div>
+      <p id="result-count" class="result-count" role="status" aria-live="polite">6 个公开项目</p>
+      <div class="project-list" id="project-list">
+        <article class="project-row" data-category="web" data-search="Skyline Courier 飞行游戏 山谷 浏览器 JavaScript">
+          <div class="project-icon web" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m5 29 8-11 7 8 7-15 16 18v8H5z"/><path d="m18 31 16-9-5 10-6 2-2 5-2-5-5-2z"/></svg></div>
+          <div class="project-text"><h3>Skyline Courier</h3><p>在程序生成的山谷中飞行、穿环并降落的桌面浏览器游戏。</p><span class="category">浏览器实验</span></div>
+          <div class="project-actions"><a class="mini-button" href="./play/skyline/">试玩</a><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-flight-game-26" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+        <article class="project-row" data-category="tools" data-search="mend patch CLI unified v4a JSON 补丁 命令行 开发工具">
+          <div class="project-icon tool" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="4"/><path d="m14 17 7 7-7 7m12 0h9"/></svg></div>
+          <div class="project-text"><h3>mend</h3><p>统一处理 unified diff、search-replace、v4a 与 JSON 补丁格式的命令行工具。</p><span class="category">开发工具</span></div>
+          <div class="project-actions"><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-hidden-spec-cli" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+        <article class="project-row" data-category="tools" data-search="Diff Speed diff line 文本差异 性能优化 开发工具">
+          <div class="project-icon tool" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M11 12h26M11 23h18M11 34h26m17-14v16M20 27v8"/><circle cx="8" cy="12" r="1"/><circle cx="8" cy="23" r="1"/><circle cx="8" cy="34" r="1"/></svg></div>
+          <div class="project-text"><h3>Diff Speed</h3><p>探索更高效的逐行差异计算，在保持输出一致的同时减少运行开销。</p><span class="category">开发工具</span></div>
+          <div class="project-actions"><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-diff-speed" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+        <article class="project-row" data-category="tools" data-search="Static Site Generator 静态站点 生成器 构建 性能 开发工具">
+          <div class="project-icon tool" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="7" width="38" height="34" rx="3"/><path d="M5 17h38m-27 8h16M16 31h16M11 12h1m4 0h1"/></svg></div>
+          <div class="project-text"><h3>Static Site Generator</h3><p>静态站点生成器的性能实验，目标是在不改变生成结果的前提下缩短构建时间。</p><span class="category">开发工具</span></div>
+          <div class="project-actions"><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-site-generator-speed" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+        <article class="project-row" data-category="algorithms" data-search="Tiny Stack VM 虚拟机 栈 字节码 算法">
+          <div class="project-icon algo" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m24 6 18 9-18 9-18-9zM6 24l18 9 18-9M6 33l18 9 18-9"/></svg></div>
+          <div class="project-text"><h3>Tiny Stack VM</h3><p>用小型栈式虚拟机探索指令执行、栈操作和程序运行的基础机制。</p><span class="category">算法实验</span></div>
+          <div class="project-actions"><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-tiny-stack-vm" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+        <article class="project-row" data-category="algorithms" data-search="Rubik's Cube Solver 魔方 求解 搜索 组合 算法">
+          <div class="project-icon algo" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m24 4 18 10v20L24 44 6 34V14zM6 14l18 10 18-10M24 24v20M15 9l18 10m-18 0v20m18-20v20M6 24l18 10 18-10"/></svg></div>
+          <div class="project-text"><h3>Rubik's Cube Solver</h3><p>面向多组魔方实例的求解器，研究组合搜索与解法构造。</p><span class="category">算法实验</span></div>
+          <div class="project-actions"><a class="mini-button secondary" href="https://github.com/kui123456789/makefun-rubiks-cube-solver" target="_blank" rel="noopener noreferrer">源码 ↗</a></div>
+        </article>
+      </div>
+      <div id="empty-state" class="empty-state" hidden><strong>没有匹配的项目</strong><p>试试更短的关键词，或者切换到“全部”。</p><button type="button" id="reset-filters" class="mini-button">重置筛选</button></div>
+    </section>
+    <section class="about" aria-labelledby="about-title"><div><h2 id="about-title">关于这个实验室</h2><p>WIFEDD 是一个面向公开项目的开发实验站。项目展示与在线体验直接来自现有公开代码；站点本身是轻量的静态网页，不需要账户，也不会收集表单数据。</p></div><a class="source-link" href="https://github.com/kui123456789" target="_blank" rel="noopener noreferrer">前往 GitHub 主页 ↗</a></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>WIFEDD 开发实验室</span><span>© 2026 · 公开项目索引</span><a href="#main">返回顶部 ↑</a></div></footer>
+  <script src="./script.js" defer></script>
+</body>
+</html>
